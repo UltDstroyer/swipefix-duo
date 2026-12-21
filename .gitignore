@@ -1,0 +1,28 @@
+# Signing material and local configuration
+*.p12
+*.keystore
+*.jks
+*.pem
+*.key
+local.properties
+.env
+.env.*
+# Build products
+*.apk
+*.idsig
+*.class
+*.dex
+build/
+.gradle/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+# Experiment scratch data
+/fit
+/rows.txt
+/vocab.txt
+/*.tsv
+/runs/*.bin
+/training-cache/
