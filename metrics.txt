@@ -1,0 +1,5 @@
+threshold 791.0
+test ignore case restored 1655 cleanChanged 12 other 47. Sequence alone restored 1655 cleanChanged 12 other 47
+test total 3500 exact 1655 cleanChanged 12 otherEdit 47 p50 28042 p95 88261 p99 169422 ns
+noisy ignore case restored 148 cleanChanged 8 other 29. Sequence alone restored 148 cleanChanged 8 other 29
+noisy total 2184 exact 148 cleanChanged 8 otherEdit 29 p50 26800 p95 94530 p99 146728 ns

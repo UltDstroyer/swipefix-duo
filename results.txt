@@ -1,0 +1,55 @@
+baseline
+test n=3500 known=3500 edge=3500 correctTop=3171
+validation budget 14/5836 threshold 772 cleanChanged 11 restored 1606 other 47
+validation budget 23/5836 threshold 701 cleanChanged 16 restored 1845 other 59
+validation budget 29/5836 threshold 671 cleanChanged 17 restored 1934 other 67
+validation budget 58/5836 threshold 570 cleanChanged 34 restored 2268 other 94
+noisy n=2184 known=1922 edge=733 correctTop=541
+validation budget 14/5836 threshold 772 cleanChanged 10 restored 114 other 29
+validation budget 23/5836 threshold 701 cleanChanged 13 restored 151 other 39
+validation budget 29/5836 threshold 671 cleanChanged 15 restored 169 other 46
+validation budget 58/5836 threshold 570 cleanChanged 29 restored 239 other 79
+skip
+test n=3500 known=3500 edge=3500 correctTop=3201
+validation budget 14/5836 threshold 833 cleanChanged 14 restored 1766 other 43
+validation budget 23/5836 threshold 763 cleanChanged 15 restored 1959 other 63
+validation budget 29/5836 threshold 722 cleanChanged 18 restored 2077 other 70
+validation budget 58/5836 threshold 618 cleanChanged 34 restored 2351 other 92
+noisy n=2184 known=1922 edge=733 correctTop=567
+validation budget 14/5836 threshold 833 cleanChanged 8 restored 155 other 29
+validation budget 23/5836 threshold 763 cleanChanged 12 restored 186 other 45
+validation budget 29/5836 threshold 722 cleanChanged 14 restored 212 other 57
+validation budget 58/5836 threshold 618 cleanChanged 24 restored 280 other 99
+decay
+test n=3500 known=3500 edge=3500 correctTop=3195
+validation budget 14/5836 threshold 808 cleanChanged 12 restored 1697 other 44
+validation budget 23/5836 threshold 767 cleanChanged 13 restored 1828 other 52
+validation budget 29/5836 threshold 688 cleanChanged 20 restored 2067 other 69
+validation budget 58/5836 threshold 591 cleanChanged 36 restored 2340 other 92
+noisy n=2184 known=1922 edge=733 correctTop=561
+validation budget 14/5836 threshold 808 cleanChanged 7 restored 142 other 28
+validation budget 23/5836 threshold 767 cleanChanged 9 restored 168 other 39
+validation budget 29/5836 threshold 688 cleanChanged 15 restored 212 other 62
+validation budget 58/5836 threshold 591 cleanChanged 24 restored 268 other 93
+sparse
+test n=3500 known=3500 edge=3500 correctTop=3190
+validation budget 14/5836 threshold 810 cleanChanged 11 restored 1648 other 43
+validation budget 23/5836 threshold 724 cleanChanged 18 restored 1917 other 58
+validation budget 29/5836 threshold 683 cleanChanged 20 restored 2039 other 68
+validation budget 58/5836 threshold 587 cleanChanged 34 restored 2305 other 87
+noisy n=2184 known=1922 edge=733 correctTop=558
+validation budget 14/5836 threshold 810 cleanChanged 8 restored 133 other 25
+validation budget 23/5836 threshold 724 cleanChanged 11 restored 185 other 48
+validation budget 29/5836 threshold 683 cleanChanged 16 restored 209 other 55
+validation budget 58/5836 threshold 587 cleanChanged 26 restored 258 other 88
+strong
+test n=3500 known=3500 edge=3500 correctTop=3180
+validation budget 14/5836 threshold 791 cleanChanged 12 restored 1655 other 47
+validation budget 23/5836 threshold 725 cleanChanged 16 restored 1854 other 58
+validation budget 29/5836 threshold 690 cleanChanged 18 restored 1964 other 62
+validation budget 58/5836 threshold 592 cleanChanged 30 restored 2253 other 75
+noisy n=2184 known=1922 edge=733 correctTop=551
+validation budget 14/5836 threshold 791 cleanChanged 8 restored 148 other 29
+validation budget 23/5836 threshold 725 cleanChanged 12 restored 182 other 43
+validation budget 29/5836 threshold 690 cleanChanged 15 restored 196 other 52
+validation budget 58/5836 threshold 592 cleanChanged 26 restored 249 other 85
